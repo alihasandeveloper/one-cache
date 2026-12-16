@@ -1,0 +1,14 @@
+{
+  "name": "One Cache",
+  "slug": "one-cache",
+  "author": "<a href='https://boomdevs.com'>BoomDevs</a>",
+  "author_profile": "https://boomdevs.com",
+  "version": "1.0.0",
+  "requires": "4.7",
+  "tested": "7.1.4",
+  "requires_php": "7.4",
+  "sections": {
+    "description": "Lightning-Fast WordPress on Autopilot",
+    "changelog": "<h4>1.0.0 - 16 December, 2026</h4><ul><li>Initial release of One Cache</li></ul>"
+  }
+}
